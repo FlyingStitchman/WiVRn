@@ -56,6 +56,7 @@ The WiVRn dashboard requires Qt6, Kirigami, and the WiVRn server.
 
 ## Compile
 
+
 From your checkout directory, compile both the server and the dashboard:
 ```bash
 cmake -B build-dashboard . -GNinja -DWIVRN_BUILD_CLIENT=OFF -DWIVRN_BUILD_SERVER=ON -DWIVRN_BUILD_DASHBOARD=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo
